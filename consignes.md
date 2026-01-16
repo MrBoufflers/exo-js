@@ -1,6 +1,8 @@
+Consigne : Créez un programme qui simule un ping sur plusieurs serveurs.
+
 Créez un tableau avec 5 adresses IP de serveurs :
 
-let serveurs = ["8.8.8.8", "1.1.1.1", "208.67.222.222", "192.168.1.1", "10.0.0.1"];
+javascript   let serveurs = ["8.8.8.8", "1.1.1.1", "208.67.222.222", "192.168.1.1", "10.0.0.1"];
 
 Utilisez une boucle for pour afficher pour chaque serveur :
 
