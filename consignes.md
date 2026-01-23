@@ -1,13 +1,27 @@
-Consigne : Créez un programme qui simule un ping sur plusieurs serveurs.
+CONSIGNES
+1.	L'élément ayant l'id "main-title" (méthode : getElementById)
+2.	Tous les éléments ayant la classe "texte" (méthode : getElementsByClassName)
+3.	Tous les éléments li (méthode : querySelectorAll)
+4.  console.log de tout ça !
 
-Créez un tableau avec 5 adresses IP de serveurs :
+Méthode	Exemple
+getElementById : document.getElementById('monId')
+getElementsByClassName : document.getElementsByClassName('maClasse')
+querySelector :	document.querySelector('.maClasse')
+querySelectorAll : document.querySelectorAll('p')
+================================
+Objectif
+Créer une mini application de liste de tâches.
 
-javascript   let serveurs = ["8.8.8.8", "1.1.1.1", "208.67.222.222", "192.168.1.1", "10.0.0.1"];
+Consignes
+Votre page HTML doit contenir :
+•	Un champ de saisie pour entrer une tâche
+•	Un bouton "Ajouter"
+•	Une liste ul vide avec l'id "listeTaches"
 
-Utilisez une boucle for pour afficher pour chaque serveur :
-
-"Ping vers [adresse IP]..."
-"Temps de réponse : [numéro]ms" (utilisez i * 15 pour simuler le temps)
-
-
-Ajoutez un compteur qui affiche à la fin : "Total : X serveurs testés"
+En JavaScript :
+1.	Au clic sur le bouton, récupérez le contenu du champ
+2.	Créez un élément li contenant ce texte
+3.	Ajoutez ce li à la liste ul
+4.	Videz le champ de saisie après l'ajout
+5.	Bonus : ajoutez un bouton "Supprimer" sur chaque tâche qui la supprime de la liste
