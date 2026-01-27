@@ -1,3 +1,45 @@
 header {
-    background-color: rgb(209, 222, 233);    
+    background-color: rgb(209, 222, 233);   
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
+
+body {
+    margin: auto;
+    width: 900px;
+}
+
+#main-title a {
+    text-decoration: none;
+    color: darkblue;
+}
+
+.text-article p:first-child {
+    font-weight: bold;
+}
+
+.text-article {
+    margin: 20px 25px;
+    padding: 20px 25px;
+    border: 2px solid darkblue;
+    text-align: center;
+}
+
+footer {
+    background-color: aquamarine;
+    margin: 20px;
+    padding: 25px;
+    color:blueviolet;
+
+}
+
+footer a {
+    text-decoration: none;
+    color: red;
+}
+
+footer a:hover {
+    color:green;
+}
+
