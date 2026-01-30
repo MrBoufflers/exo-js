@@ -1,45 +1,53 @@
-header {
-    background-color: rgb(209, 222, 233);   
+#main-article {
+    background-color: blueviolet;
+}
+
+.article {
+    margin: 50px;
+    background-color: rgb(211, 165, 255);
+    color: white;
+    padding: 25px;
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 350px;
+    height: 700px;
     display: flex;
-    align-items: center;
+    flex-direction: column;
     justify-content: space-between;
 }
 
+header {
+    background-color: darkcyan;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+}
+
+nav ul {
+  display: flex;  
+}
+
+li {
+    list-style-type: none;
+    margin: 35px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
 body {
-    margin: auto;
-    width: 900px;
+    margin: 0;
 }
 
-#main-title a {
-    text-decoration: none;
-    color: darkblue;
+.text-xl {
+     font-size: 20px;
 }
 
-.text-article p:first-child {
-    font-weight: bold;
+main {
+    display: flex;
+    justify-content: center;
 }
-
-.text-article {
-    margin: 20px 25px;
-    padding: 20px 25px;
-    border: 2px solid darkblue;
-    text-align: center;
-}
-
-footer {
-    background-color: aquamarine;
-    margin: 20px;
-    padding: 25px;
-    color:blueviolet;
-
-}
-
-footer a {
-    text-decoration: none;
-    color: red;
-}
-
-footer a:hover {
-    color:green;
-}
-
